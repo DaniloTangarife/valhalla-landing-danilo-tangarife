@@ -138,38 +138,57 @@
             </div>
         </section>
 
-        <section id="faq">
-            <h2>Preguntas frecuentes</h2>
-            <details>
-                <summary>¿Cómo me registro en el servicio?</summary>
-                <p>
-                    Déjanos tu correo y un asesor te contactará en menos de 24 horas.
-                </p>
-            </details>
-            <details>
-                <summary>¿Qué debo preparar antes de empezar?</summary>
-                <p>
-                    Acceso de lectura a tu repositorio y una breve descripción de tu producto.
-                </p>
-            </details>
-            <details>
-                <summary>¿Mi empresa necesita un equipo técnico propio?</summary>
-                <p>
-                    No. Nuestro reporte está pensado para 
-                    que cualquier persona del negocio entienda las prioridades.
-                </p>
-            </details>
-
-            <h3>¿Cómo podemos ayudarte?</h3>
-            <p>
-                Suscríbete a nuestro boletín y recibe novedades
-                sobre seguridad y buenas prácticas.
-            </p>
-            <form action="#faq" method="get">
-                <label for="newsletter-email">Correo electrónico</label>
-                <input type="email" id="newsletter-email" name="email" required>
-                <button type="submit">Suscribirme</button>
-            </form>
+        <section id="faq" class="py-20 px-6">
+            <div class="max-w-6xl mx-auto grid grid-cols-1 gap-12">
+                <div>
+                    <h2 class="text-3x-l font-bold mb-8">Preguntas frecuentes</h2>
+                    <details class="group bg-val-surface rounded-xl border border-white/5 mb-4">
+                        <summary class="flex justify-between items-center p-5 cursor-pointer font-semibold list-none">
+                            ¿Cómo me registro en el servicio?
+                            <span class="text-val-accent group-open:rotate-45 transition-transform">+</span>
+                        </summary>
+                        <div class="px-5 pb-5 text-val-muted text-sm">
+                            <p>
+                                Déjanos tu correo y un asesor te contactará en menos de 24 horas.
+                            </p>
+                        </div>
+                    </details>
+                    <details class="group bg-val-surface rounded-xl border border-white/5 mb-4">
+                        <summary class="flex justify-between items-center p-5 cursor-pointer font-semibold list-none">
+                            ¿Qué debo preparar antes de empezar?
+                            <span class="text-val-accent group-open:rotate-45 transition-transform">+</span>
+                        </summary>
+                        <div class="px-5 pb-5 text-val-muted text-sm">
+                            Acceso de lectura a tu repositorio y una breve descripción de tu producto.
+                        </div>
+                    </details>
+                    <details class="group bg-val-surface rounded-xl border border-white/5 mb-4">
+                        <summary class="flex justify-between items-center p-5 cursor-pointer font-semibold list-none">
+                            ¿Mi empresa necesita un equipo técnico propio?
+                            <span class="text-val-accent group-open:rotate-45 transition-transform">+</span>
+                        </summary>
+                        <div class="px-5 pb-5 text-val-muted text-sm">
+                            No. Nuestro reporte está pensado para 
+                            que cualquier persona del negocio entienda las prioridades.
+                        </div>
+                    </details>
+                </div>
+                <div class="bg-val-surface p-8 rounded-val-card border border-white/5">
+                    <h3>¿Cómo podemos ayudarte?</h3>
+                    <p>
+                        Suscríbete a nuestro boletín y recibe novedades
+                        sobre seguridad y buenas prácticas.
+                    </p>
+                    
+                    <form action="#faq" method="get" class="flex flex-col gap-4 max-w-lg mx-auto">
+                        <div class="input-group relative flex-1">
+                            <label for="newsletter-email" class="sr-only">Correo electrónico</label>
+                            <input type="email" id="newsletter-email" name="email" required placeholder="tu@correo.com" aria-describedby="hero-email-error" class="email-input w-full px-6 py-3.5 rounded-val-pill bg-transparent border border-val-muted text-val-text focus:border-val-accent">
+                            <span id="hero-email-error" class="error-msg absolute -bottom-6 left-4 text-val-error text-xs" aria-live="polite">Ingresa un correo válido</span>
+                        </div>
+                        <button type="submit" class="px-8 py-3.5 rounded-val-pill bg-val-accent text-val-on-accent font-semibold hover:bg-opacity-90">Suscribirme</button>
+                    </form>
+                </div>
         </section>
 
         <section id="testimonials">
