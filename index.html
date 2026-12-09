@@ -23,21 +23,27 @@
 
 </head>
 <body class="bg-val-bg text-val-text font-sans selection:bg-val-accent selection:text-val-on-accent">
-    <header>
-        <a href="#home">Valhalla</a>
-        <nav aria-label="Navegación principal">
-            <ul>
-                <li><a href="#home">Inicio</a></li>
-                <li><a href="#about">Nosotros</a></li>
-                <li><a href="#services">Servicios</a></li>
-                <li><a href="#faq">Preguntas</a></li>
-                <li><a href="#testimonial">Testimonios</a></li>
-                <li><a href="#pricing">Precios</a></li>
-            </ul>
-        </nav>
+    <header class="fixed top-0 inset-x-0 z-50 bg-val-bg/90 backdrop-blur-md border-b border-white/5">
+        <div class="max-w-6xl mx-auto px-6 h-20 flex items-center justify-between relative">
+            <input type="checkbox" id="menu-toggle" class="peer sr-only" aria-controls="main-navigation">
+            <a href="#home" class="text-2xl font-bold tracking-tight z-10">Valhalla</a>
+            <label for="menu-toggle" class="lg:hidden cursor-pointer p-2 text-val-text hover:text-val-accent peer-focus-visible:ring-2 peer-focus-visible:ring-val-accent peer-focus-visible:outline-none rounded-md z-10">
+              <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+            </label>
+            <nav id="main-navigation" class="absolute top-full left-0 w-full bg-val-surface border-b border-val-bg hidden peer-checked:block" aria-label="Navegación principal">
+                <ul class="flex flex-col p-6 text-center">
+                    <li><a href="#home" class="block py-2 text-val-muted hover:text-val-accent font-medium">Inicio</a></li>
+                    <li><a href="#about" class="block py-2 text-val-muted hover:text-val-accent font-medium">Nosotros</a></li>
+                    <li><a href="#services" class="block py-2 text-val-muted hover:text-val-accent font-medium">Servicios</a></li>
+                    <li><a href="#faq" class="block py-2 text-val-muted hover:text-val-accent font-medium">Preguntas</a></li>
+                    <li><a href="#testimonial" class="block py-2 text-val-muted hover:text-val-accent font-medium">Testimonios</a></li>
+                    <li><a href="#pricing" class="block py-2 text-val-muted hover:text-val-accent font-medium">Precios</a></li>
+                </ul>
+            </nav>
+        </div>
     </header>
 
-    <main>
+    <main class="pt-20">
         <section id="home">
             <h1>Soluciones inteligentes para hacer crecer tu negocio en línea</h1>
             <p>Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te ayudamos a lanzar software confiable.</p>
