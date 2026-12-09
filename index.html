@@ -7,6 +7,184 @@
   <meta name="description" content="Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te ayudamos a lanzar software confiable.">
 </head>
 <body>
-  
+    <header>
+        <a href="#home">Valhalla</a>
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="#home">Inicio</a></li>
+                <li><a href="#about">Nosotros</a></li>
+                <li><a href="#services">Servicios</a></li>
+                <li><a href="#faq">Preguntas</a></li>
+                <li><a href="#testimonial">Testimonios</a></li>
+                <li><a href="#pricing">Precios</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home">
+            <h1>Soluciones inteligentes para hacer crecer tu negocio en línea</h1>
+            <p>Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te ayudamos a lanzar software confiable.</p>
+            <form action="#faq" method="get">
+            <label for="hero-email">Correo electrónico</label>
+            <input type="email" id="hero-email" name="email" required autocomplete="email" placeholder="tu@correo.com">
+            <button type="submit">Suscribirme</button>
+            </form>
+        </section>
+
+        <section>
+            <span>Nosotros</span>
+            <h2>El mejor lugar para auditar tu software</h2>
+            <p>
+                Combinamos revisiones humanas y herramientas automáticas para encontrar errores,
+                vulnerabilidades y deuda técnica. Te entregamos un reporte claro, con prioridades y pasos
+                concretos para corregir.
+            </p>
+            <a href="#services">Conoce más →</a>
+            <img src="assets/img/persona_programando.jpg"alt="Persona programando en una computadora" width="800" height="600" loading="lazy">
+        </section>
+
+        <section id="services">
+            <span>Cómo funciona</span>
+            <h2>Acompañamos a equipos en toda Latinoamérica</h2>
+            <p>
+                Startups, agencias y áreas de TI confían en nosotros 
+                para mantener su software sano mientras crecen.
+            </p>
+            <article>
+                <h3>Publicación</h3>
+                <p>
+                    Planea, revisa y publica cada versión con controles de calidad automáticos.
+                </p>
+            </article>
+            <article>
+                <h3>Analítica</h3>
+                <p>
+                    Mide el rendimiento de tu aplicación y recibe reportes fáciles de entender.
+                </p>
+            </article>
+            <article>
+                <h3>Acompañamiento</h3>
+                <p>
+                    Un auditor asignado resuelve tus dudas y revisa contigo cada hallazgo.
+                </p>
+            </article>
+        </section>
+
+        <section id="faq">
+            <h2>Preguntas frecuentes</h2>
+            <details>
+                <summary>¿Cómo me registro en el servicio?</summary>
+                <p>
+                    Déjanos tu correo y un asesor te contactará en menos de 24 horas.
+                </p>
+            </details>
+            <details>
+                <summary>¿Qué debo preparar antes de empezar?</summary>
+                <p>
+                    Acceso de lectura a tu repositorio y una breve descripción de tu producto.
+                </p>
+            </details>
+            <details>
+                <summary>¿Mi empresa necesita un equipo técnico propio?</summary>
+                <p>
+                    No. Nuestro reporte está pensado para 
+                    que cualquier persona del negocio entienda las prioridades.
+                </p>
+            </details>
+
+            <h3>¿Cómo podemos ayudarte?</h3>
+            <p>
+                Suscríbete a nuestro boletín y recibe novedades
+                sobre seguridad y buenas prácticas.
+            </p>
+            <form action="#faq" method="get">
+                <label for="newsletter-email">Correo electrónico</label>
+                <input type="email" id="newsletter-email" name="email" required>
+                <button type="submit">Suscribirme</button>
+            </form>
+        </section>
+
+        <section id="testimonials">
+            <span>Testimonios</span>
+            <h2>Lo que dicen nuestros clientes</h2>
+            <article id="testimonial-1">
+                <p>
+                    Encontraron en una semana problemas que
+                    llevábamos meses sin ver. El reporte fue clarísimo.
+                </p>
+                <strong>Amelia Ortiz</strong>
+                <span>Gerente general</span>
+            </article>
+            <article id="testimonial-2">
+                <p>
+                    Su revisión nos ayudó a lanzar la nueva versión sin incidentes.
+                    Ahora auditamos cada trimestre.
+                </p>
+                <strong>Jacobo Restrepo</strong>
+                <span>CTO</span>
+            </article>
+            <article id="testimonial-3">
+                <p>
+                    Por fin un reporte técnico que todo el equipo entiende. 
+                    Las prioridades quedaron claras desde el día uno.
+                </p>
+                <strong>Mariana Quintero</strong>
+                <span>Líder de producto</span>
+            </article>
+            <a href="#testimonial-1" aria-label="Testimonio 1"></a>
+            <a href="#testimonial-2" aria-label="Testimonio 2"></a>
+            <a href="#testimonial-3" aria-label="Testimonio 3"></a>
+        </section>
+
+        <section id="pricing">
+            <span>Precios</span>
+            <h2>Planes a tu medida</h2>
+            <article>
+                <h3>Básico</h3>
+                <p>$40</p>
+                <ul>
+                    <li>1 repositorio</li>
+                    <li>Reporte mensual</li>
+                    <li>Soporte por correo</li>
+                </ul>
+                <a href="#faq">Quiero este plan</a>
+            </article>
+            <article>
+                <h3>Pro</h3>
+                <p>$70</p>
+                <ul>
+                    <li>5 repositorios</li>
+                    <li>Reporte semanal</li>
+                    <li>Soporte por correo</li>
+                </ul>
+                <a href="#faq">Quiero este plan</a>
+            </article>
+            <article>
+                <h3>Empresa</h3>
+                <p>$110</p>
+                <ul>
+                    <li>10 repositorios</li>
+                    <li>Reporte diario</li>
+                    <li>Soporte por correo y presencial</li>
+                </ul>
+                <a href="#faq">Quiero este plan</a>
+            </article>
+        </section>
+    </main>
+
+    <footer>
+        <p>
+            &copy; 2026 Valhalla. Todos los derechos reservados.
+        </p>
+        <nav aria-label="Navegación del pie de página">
+            <ul>
+                <li><a href="#about">Nostros</a></li>
+                <li><a href="#services">Servicios</a></li>
+                <li><a href="#testimonials">Testimonios</a></li>
+                <li><a href="#home">Volver arriba ↑</a></li>
+            </ul>
+        </nav>
+    </footer>
 </body>
 </html>
