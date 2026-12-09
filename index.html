@@ -5,8 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Valhalla — Auditoría de Software</title>
   <meta name="description" content="Auditamos tu código, detectamos riesgos antes de que lleguen a producción y te ayudamos a lanzar software confiable.">
+
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script>
+    tailwind.config = {
+      corePlugins: { preflight: false },
+      theme: { extend: { colors: { val: { bg: '#0D121C', surface: '#1C2333', footer: '#1E293B', accent: '#D6F98A', text: '#FFFFFF', muted: '#8A93A6', 'on-accent': '#0D121C', error: '#FF6B6B' } }, fontFamily: { sans: ['Inter', 'sans-serif'] }, borderRadius: { 'val-pill': '999px', 'val-card': '24px' } } }
+    }
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style type="text/tailwindcss">
+    *, ::before, ::after { box-sizing: border-box; margin: 0; padding: 0; border-width: 0; border-style: solid; }
+    body { line-height: 1.5; -webkit-font-smoothing: antialiased; }
+    ul { list-style: none; } a { text-decoration: none; color: inherit; } img { max-width: 100%; display: block; }
+    button, input, select, textarea { font: inherit; }
+  </style>
+
 </head>
-<body>
+<body class="bg-val-bg text-val-text font-sans selection:bg-val-accent selection:text-val-on-accent">
     <header>
         <a href="#home">Valhalla</a>
         <nav aria-label="Navegación principal">
